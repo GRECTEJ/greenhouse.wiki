@@ -9,6 +9,9 @@ Things the project will need
 
 internet connection setup
 
+good link to a similar project (ignore the parts about power switches we are using 12V relays)
+http://bennet.org/blog/raspberry-pi-terrarium-controller/
+
 possible resources for communication
 http://mqtt.org/
 http://mosquitto.org/
